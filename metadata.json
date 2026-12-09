@@ -1,0 +1,6 @@
+{
+  "name": "Paninia",
+  "description": "منصة الذكاء الاصطناعي لدبلجة أفلام ومسلسلات الكرتون إلى اللغة العربية العامية واللهجة المصرية بأصوات شخصيات متعددة.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
